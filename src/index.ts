@@ -18,7 +18,7 @@ function addTask(title: string): void {
 function listTasks(): void {
   tasks.forEach(task => {
     console.log(
-      `${task.id}. ${task.title} - ${task.completed ? "Done" : "Pending"}`
+      '${task.id}. ${task.title} - ${task.completed ? "Done" : "Pending"}'
     );
   });
 }
